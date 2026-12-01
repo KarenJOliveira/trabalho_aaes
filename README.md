@@ -2,8 +2,6 @@
 
 Projeto Java de exemplo para simular as operações principais de um checkout: montagem do carrinho, cálculo de valores, validação da compra, escolha de pagamento, criação e evolução do pedido.
 
-O projeto foi desenvolvido com Maven, Java 21 e JUnit 5. Ele é uma biblioteca de domínio, sem interface gráfica, API HTTP ou persistência em banco de dados.
-
 ## Funcionalidades
 
 - Criar produtos e adicionar itens ao carrinho.
@@ -17,23 +15,6 @@ O projeto foi desenvolvido com Maven, Java 21 e JUnit 5. Ele é uma biblioteca d
 - Evoluir o pedido pelos estados Criado, Pago, Enviado e Entregue.
 - Cancelar pedidos enquanto estão no estado Criado.
 - Notificar clientes observadores sobre alterações do pedido.
-
-## Pré-requisitos
-
-- Java 21
-- Maven 3
-
-## Como executar
-
-```bash
-mvn test
-```
-
-Para compilar:
-
-```bash
-mvn compile
-```
 
 ## Exemplo de uso
 
